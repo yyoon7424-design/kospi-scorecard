@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-09-22",
-    "signal": "상승 우세",
-    "normalized_score": 0.5,
-    "actual_change_pct": null,
-    "matched": null
-  },
-  {
     "date": "2026-09-23",
     "signal": "중립",
     "normalized_score": 0,
@@ -416,6 +409,13 @@
     "date": "2026-12-14",
     "signal": "상승 우세",
     "normalized_score": 1.0,
+    "actual_change_pct": null,
+    "matched": null
+  },
+  {
+    "date": "2026-12-15",
+    "signal": "중립",
+    "normalized_score": 0,
     "actual_change_pct": null,
     "matched": null
   }
