@@ -1,59 +1,86 @@
 {
-  "updated_at": "2026-12-15T16:20:09.197886+00:00",
+  "updated_at": "2026-12-16T10:02:58.333678+00:00",
   "rows": [
     {
       "name": "원/달러 환율",
-      "label": "데이터 없음",
+      "label": "+1.17%",
       "weight": 1.0,
-      "contrib": null
+      "contrib": -1.0
     },
     {
       "name": "S&P500 (SPY)",
-      "label": "데이터 없음",
+      "label": "-1.27%",
       "weight": 1.0,
-      "contrib": null
+      "contrib": -1.0
     },
     {
       "name": "나스닥 (QQQ)",
-      "label": "데이터 없음",
+      "label": "-0.83%",
       "weight": 0.5,
-      "contrib": null
+      "contrib": -0.5
     },
     {
       "name": "반도체ETF (SOXX)",
-      "label": "데이터 없음",
+      "label": "-0.59%",
       "weight": 2.0,
-      "contrib": null
+      "contrib": -2.0
     },
     {
       "name": "WTI 유가",
-      "label": "데이터 없음",
+      "label": "-12.43%(전월비)",
       "weight": 0.5,
-      "contrib": null
+      "contrib": 0.5
     },
     {
       "name": "미국채 10년물",
-      "label": "데이터 없음",
+      "label": "4.97% (전월 5.13%)",
       "weight": 1.0,
-      "contrib": null
+      "contrib": 1.0
     }
   ],
-  "score": 0.0,
-  "normalized_score": 0,
-  "signal": "중립",
-  "top_factor": null,
+  "score": -3.0,
+  "normalized_score": -0.5,
+  "signal": "하락 우세",
+  "top_factor": "반도체ETF (SOXX)",
   "reason": null,
   "foreign_flow": null,
-  "expanded": null,
+  "expanded": {
+    "semiconductor": {
+      "stocks": [
+        {
+          "symbol": "NVDA",
+          "label": "-3.56%",
+          "change": -3.5593
+        },
+        {
+          "symbol": "TSM",
+          "label": "-1.79%",
+          "change": -1.7915
+        },
+        {
+          "symbol": "INTC",
+          "label": "-1.04%",
+          "change": -1.0413
+        },
+        {
+          "symbol": "AMD",
+          "label": "+1.78%",
+          "change": 1.7846
+        },
+        {
+          "symbol": "MU",
+          "label": "+0.49%",
+          "change": 0.4881
+        }
+      ],
+      "reason": null
+    },
+    "geopolitics": null,
+    "global_markets": null,
+    "monetary_policy": null
+  },
   "track_record": {
     "recent": [
-      {
-        "date": "2026-12-02",
-        "signal": "상승 우세",
-        "normalized_score": 0.5,
-        "actual_change_pct": null,
-        "matched": null
-      },
       {
         "date": "2026-12-03",
         "signal": "상승 우세",
@@ -114,6 +141,13 @@
         "date": "2026-12-15",
         "signal": "중립",
         "normalized_score": 0,
+        "actual_change_pct": null,
+        "matched": null
+      },
+      {
+        "date": "2026-12-16",
+        "signal": "하락 우세",
+        "normalized_score": -0.5,
         "actual_change_pct": null,
         "matched": null
       }
