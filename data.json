@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T02:56:47.646144+00:00",
+  "updated_at": "2026-12-18T01:54:18.344165+00:00",
   "rows": [
     {
       "name": "원/달러 환율",
@@ -9,19 +9,19 @@
     },
     {
       "name": "S&P500 (SPY)",
-      "label": "+1.10%",
+      "label": "+3.30%",
       "weight": 1.0,
       "contrib": 1.0
     },
     {
       "name": "나스닥 (QQQ)",
-      "label": "+1.98%",
+      "label": "+4.45%",
       "weight": 0.5,
       "contrib": 0.5
     },
     {
       "name": "반도체ETF (SOXX)",
-      "label": "+6.57%",
+      "label": "+8.73%",
       "weight": 2.0,
       "contrib": 2.0
     },
@@ -44,16 +44,43 @@
   "top_factor": "반도체ETF (SOXX)",
   "reason": null,
   "foreign_flow": null,
-  "expanded": null,
+  "expanded": {
+    "semiconductor": {
+      "stocks": [
+        {
+          "symbol": "NVDA",
+          "label": "+11.75%",
+          "change": 11.7537
+        },
+        {
+          "symbol": "TSM",
+          "label": "+7.10%",
+          "change": 7.0996
+        },
+        {
+          "symbol": "INTC",
+          "label": "+9.21%",
+          "change": 9.2078
+        },
+        {
+          "symbol": "AMD",
+          "label": "+11.60%",
+          "change": 11.603
+        },
+        {
+          "symbol": "MU",
+          "label": "+7.24%",
+          "change": 7.2363
+        }
+      ],
+      "reason": null
+    },
+    "geopolitics": null,
+    "global_markets": null,
+    "monetary_policy": null
+  },
   "track_record": {
     "recent": [
-      {
-        "date": "2026-12-04",
-        "signal": "상승 우세",
-        "normalized_score": 1.0,
-        "actual_change_pct": null,
-        "matched": null
-      },
       {
         "date": "2026-12-07",
         "signal": "하락 우세",
@@ -112,6 +139,13 @@
       },
       {
         "date": "2026-12-17",
+        "signal": "상승 우세",
+        "normalized_score": 0.6666666666666666,
+        "actual_change_pct": null,
+        "matched": null
+      },
+      {
+        "date": "2026-12-18",
         "signal": "상승 우세",
         "normalized_score": 0.6666666666666666,
         "actual_change_pct": null,
