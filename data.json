@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-28T02:33:27.502053+00:00",
+  "updated_at": "2026-12-29T04:30:59.702919+00:00",
   "rows": [
     {
       "name": "원/달러 환율",
-      "label": "-0.05%",
+      "label": "+0.44%",
       "weight": 1.0,
-      "contrib": 1.0
+      "contrib": -1.0
     },
     {
       "name": "S&P500 (SPY)",
-      "label": "+0.79%",
+      "label": "-0.22%",
       "weight": 1.0,
-      "contrib": 1.0
+      "contrib": -1.0
     },
     {
       "name": "나스닥 (QQQ)",
-      "label": "+0.53%",
+      "label": "-0.32%",
       "weight": 0.5,
-      "contrib": 0.5
+      "contrib": -0.5
     },
     {
       "name": "반도체ETF (SOXX)",
-      "label": "-0.96%",
+      "label": "+0.60%",
       "weight": 2.0,
-      "contrib": -2.0
+      "contrib": 2.0
     },
     {
       "name": "WTI 유가",
@@ -38,56 +38,15 @@
       "contrib": 1.0
     }
   ],
-  "score": 2.0,
-  "normalized_score": 0.3333333333333333,
+  "score": 1.0,
+  "normalized_score": 0.16666666666666666,
   "signal": "상승 우세",
   "top_factor": "반도체ETF (SOXX)",
   "reason": null,
   "foreign_flow": null,
-  "expanded": {
-    "semiconductor": {
-      "stocks": [
-        {
-          "symbol": "NVDA",
-          "label": "+0.72%",
-          "change": 0.7244
-        },
-        {
-          "symbol": "TSM",
-          "label": "-0.50%",
-          "change": -0.4974
-        },
-        {
-          "symbol": "INTC",
-          "label": "-1.60%",
-          "change": -1.6034
-        },
-        {
-          "symbol": "AMD",
-          "label": "-1.34%",
-          "change": -1.3371
-        },
-        {
-          "symbol": "MU",
-          "label": "-1.41%",
-          "change": -1.4059
-        }
-      ],
-      "reason": null
-    },
-    "geopolitics": null,
-    "global_markets": null,
-    "monetary_policy": null
-  },
+  "expanded": null,
   "track_record": {
     "recent": [
-      {
-        "date": "2026-12-15",
-        "signal": "중립",
-        "normalized_score": 0,
-        "actual_change_pct": null,
-        "matched": null
-      },
       {
         "date": "2026-12-16",
         "signal": "하락 우세",
@@ -148,6 +107,13 @@
         "date": "2026-12-28",
         "signal": "상승 우세",
         "normalized_score": 0.3333333333333333,
+        "actual_change_pct": null,
+        "matched": null
+      },
+      {
+        "date": "2026-12-29",
+        "signal": "상승 우세",
+        "normalized_score": 0.16666666666666666,
         "actual_change_pct": null,
         "matched": null
       }
